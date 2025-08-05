@@ -3,7 +3,7 @@ import {
   addServerToConfig, 
   getServerFromConfig, 
   removeServerFromConfig 
-} from '../src/server-config';
+} from '../../src/configs/server-config';
 
 describe('addServerToConfig', () => {
   it('should add server to VS Code format', () => {

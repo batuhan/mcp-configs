@@ -6,7 +6,7 @@ import {
   isValidUrl,
   splitAliases,
   createServerConfig
-} from '../src/utils';
+} from '../../src/configs/utils';
 
 describe('parseKeyValueOption', () => {
   it('should parse simple key=value pairs', () => {

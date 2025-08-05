@@ -1,6 +1,6 @@
-# MCP Config Manager
+# @bi/mcp
 
-A modern TypeScript library for managing MCP (Model Context Protocol) server configurations across multiple applications like VS Code, Cursor, Claude Desktop, and more.
+MCP (Model Context Protocol) utilities and configuration management for TypeScript/Node.js applications.
 
 ## Features
 
@@ -14,7 +14,7 @@ A modern TypeScript library for managing MCP (Model Context Protocol) server con
 ## Installation
 
 ```bash
-npm install mcp-config-manager
+npm install @bi/mcp
 ```
 
 ## Usage
@@ -22,9 +22,9 @@ npm install mcp-config-manager
 ### Import the library
 
 ```typescript
-import * as mcpConfig from 'mcp-config-manager';
+import * as mcpConfig from @bi/mcp/configs;
 // Or import specific functions
-import { scan, view, set, remove, alias, sync, asJson } from 'mcp-config-manager';
+import { scan, view, set, remove, alias, sync, asJson } from @bi/mcp/configs;
 ```
 
 ### Scan for MCP Servers
@@ -32,7 +32,7 @@ import { scan, view, set, remove, alias, sync, asJson } from 'mcp-config-manager
 Discover all MCP servers configured across your system:
 
 ```typescript
-import { scan } from 'mcp-config-manager';
+import { scan } from @bi/mcp/configs;
 
 // Scan with default table format
 const servers = await scan();
@@ -51,7 +51,7 @@ const plainOutput = await scan({ format: 'table', useColors: false });
 View servers in specific configuration files or aliases:
 
 ```typescript
-import { view } from 'mcp-config-manager';
+import { view } from @bi/mcp/configs;
 
 // View all configured aliases
 const allServers = await view(undefined, { all: true });
@@ -69,7 +69,7 @@ const jsonView = await view('cursor', { format: 'json' });
 ### Add or Update Servers
 
 ```typescript
-import { set } from 'mcp-config-manager';
+import { set } from @bi/mcp/configs;
 
 // Add a command-based server
 const results = await set(
@@ -104,7 +104,7 @@ const multiResults = await set(
 ### Remove Servers
 
 ```typescript
-import { remove } from 'mcp-config-manager';
+import { remove } from @bi/mcp/configs;
 
 // Remove a server from an alias
 const removeResults = await remove('vscode', 'my-server');
@@ -116,7 +116,7 @@ const multiRemove = await remove('vscode,cursor', 'old-server');
 ### Create Aliases
 
 ```typescript
-import { alias } from 'mcp-config-manager';
+import { alias } from @bi/mcp/configs;
 
 // Create an alias for a custom config file
 const aliasResult = await alias(
@@ -131,7 +131,7 @@ const aliasResult = await alias(
 Merge and synchronize server configurations across multiple applications:
 
 ```typescript
-import { sync } from 'mcp-config-manager';
+import { sync } from @bi/mcp/configs;
 
 // Sync servers across applications
 const syncResults = await sync(
@@ -148,7 +148,7 @@ const syncResults = await sync(
 Convert command-line arguments to MCP server JSON configuration:
 
 ```typescript
-import { asJson } from 'mcp-config-manager';
+import { asJson } from @bi/mcp/configs;
 
 // Convert a command to JSON config
 const commandJson = asJson('node', ['server.js', '--port', '3000'], {

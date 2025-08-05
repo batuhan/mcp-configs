@@ -11,7 +11,7 @@ import {
   alias, 
   sync, 
   asJson 
-} from '../src';
+} from '../../src/configs';
 
 async function main() {
   console.log('=== MCP Config Manager Examples ===\n');

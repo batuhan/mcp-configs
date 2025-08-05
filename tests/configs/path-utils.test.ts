@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import * as os from 'os';
 import * as path from 'path';
-import { expandPath } from '../src/path-utils';
+import { expandPath } from '../../src/configs/path-utils';
 
 describe('expandPath', () => {
   it('should expand ~ to home directory', () => {

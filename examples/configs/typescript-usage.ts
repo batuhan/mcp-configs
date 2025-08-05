@@ -17,7 +17,7 @@ import {
   areConfigsIdentical,
   expandPath,
   getConfigsFilePath
-} from 'mcp-config-manager';
+} from '@bi/mcp/configs';
 
 // Import types separately for better tree-shaking
 import type {
@@ -27,7 +27,7 @@ import type {
   FormatOptions,
   SyncOptions,
   ServerConfigOptions
-} from 'mcp-config-manager';
+} from '@bi/mcp/configs';
 
 // You can also import constants
 import {
@@ -35,7 +35,7 @@ import {
   FORMAT_JSON,
   FORMAT_PRETTY,
   FORMAT_TABLE
-} from 'mcp-config-manager';
+} from '@bi/mcp/configs';
 
 /**
  * Example: Working with types

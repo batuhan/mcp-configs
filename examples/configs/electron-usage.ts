@@ -12,14 +12,14 @@ import {
   asJson,
   loadConfigsFile,
   saveConfigsFile
-} from 'mcp-config-manager';
+} from '@bi/mcp/configs';
 
 import type {
   ServerConfig,
   FormatOptions,
   ConfigsFile,
   SyncOptions
-} from 'mcp-config-manager';
+} from '@bi/mcp/configs';
 
 // Example: Electron main process
 export class MCPConfigService {
