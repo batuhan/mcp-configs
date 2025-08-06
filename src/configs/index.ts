@@ -1,30 +1,15 @@
-// MCP Config Manager - Configuration management for MCP servers
+// MCP Config Manager - Simple API for managing MCP clients and servers
 
-// Export all types explicitly
-export type {
-  ServerConfig,
-  ConfigAlias,
-  ConfigsFile,
-  FormatOptions,
-  SyncOptions,
-  ServerConfigOptions
-} from './types';
-
-// Export constants
+// Export main client management functions
 export {
-  DEFAULT_JSON_PATH,
-  FORMAT_JSON,
-  FORMAT_PRETTY,
-  FORMAT_TABLE,
-  DIR_PERMISSIONS,
-  FILE_PERMISSIONS
-} from './types';
+  getInstalledClients,
+  addServerToClient,
+  removeServerFromClient,
+  getClientServers,
+  type MCPClient,
+  type MCPServer
+} from './clients';
 
-// Export all functions
-export * from './path-utils';
-export * from './config-file';
-export * from './server-config';
-export * from './scanner';
-export * from './formatter';
-export * from './utils';
-export * from './commands';
+// Also export scan for discovering servers across all clients
+export { scan } from './commands';
+export { type ServerConfig, type ScanOptions } from './types';
